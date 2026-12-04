@@ -1,0 +1,47 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Test, lint, and coverage output
+.pytest_cache/
+.hypothesis/
+.benchmarks/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+junit.xml
+unit.xml
+integration.xml
+coverage.json
+
+# Build and audit output
+build/
+dist/
+*.egg-info/
+runtime-requirements.txt
+audit-requirements.txt
+dependency-audit.json
+*.prof
+
+# Keep project data out of Git. Synthetic test fixtures are separate.
+/data/
+
+# Separately checked-out framework and generated agents
+/.engineering/
+/.github/agents/architect.agent.md
+/.github/agents/data-steward.agent.md
+/.github/agents/developer.agent.md
+/.github/agents/documentation.agent.md
+/.github/agents/orchestrator.agent.md
+/.github/agents/reviewer.agent.md
+/.github/agents/scientific-expert.agent.md
+/.github/agents/verification.agent.md

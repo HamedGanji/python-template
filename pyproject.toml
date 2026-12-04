@@ -1,0 +1,33 @@
+[project]
+name = "python-template"
+version = "0.1.0"
+description = "Minimal scientific Python project template"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.9", "pytest-cov>=6", "mypy>=1.13", "bandit>=1.8", "pip-audit>=2.7", "pre-commit>=4", "radon>=6", "hypothesis>=6", "pytest-benchmark>=5"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+extend-exclude = [".engineering"]
+[tool.ruff.lint]
+select = ["C90","E", "F", "I", "B", "UP", "N", "D100", "D101", "D102", "D103", "D104", "D105", "D106", "D107"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+
+[tool.coverage.run]
+branch = true
+source = ["engineering_toolkit", "scripts"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["D"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 15
